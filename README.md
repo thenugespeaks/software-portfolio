@@ -19,7 +19,7 @@ for Fortune 500 companies, federal agencies, and SaaS products.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/don-nguyen-980a9074)
 [![Email](https://img.shields.io/badge/Email-thenugespeaks%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thenugespeaks@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge&logo=readdotcv&logoColor=white)](./Don_Nguyen_Resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-111827?style=for-the-badge&logo=readdotcv&logoColor=white)](./Don%20Nguyen%20-%20Software%20Engineer.pdf)
 <!-- TODO: upload your resume PDF to this repo with the file name above, or change the link -->
 
 📍 New York City · Open to full-time and contract roles
