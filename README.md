@@ -1,5 +1,66 @@
 
 ## 🚀 Featured Projects
+### 🌃 Star Party
+<table>
+  <tr>
+    <td width="70%" valign="top">
+
+**Star Party** is a cross-platform Flutter web, mobile, and desktop app featuring a searchable database of star parties and permanent dark sky sites for amateur astronomers and stargazers. Easily filter locations by event type, darkness rating (using color-coded **Bortle 1–9** badges), and map bounds, toggle a global light pollution overlay, plan multi-stop stargazing itineraries, and log your observing sessions—all inside a dark-adapted glassmorphic UI with a one-click **Night Vision** red-shift mode.
+
+Anyone can browse the database immediately in **Guest Mode** with no login required. Signing in with email or Google OAuth (powered by Supabase) unlocks saving and community contributions: RSVP to upcoming star parties, submit or edit star parties and dark sky sites (with URL auto-extraction and automatic geocoding), keep an observation log with RA/DEC coordinates, and manage your personal gear list.
+
+### Highlights
+- **Searchable Star Party & Dark Sky Site Database:** Filter by **All**, **Star Parties** (Stellar Teal), or **Dark Sky Sites** (Purple Moon), search by location or target, sort chronologically or alphabetically, and filter by maximum **Bortle Class (1–9)** with standard color-coded darkness badges.
+- **Instant Guest Mode:** Explore the full directory, interactive map, event galleries, and Night Vision mode right from the home page without signing in; sign-in prompts appear only when saving changes.
+- **Interactive Map & Light Pollution Overlay:** Browse sites on a dark map with a toggleable World Atlas 2022 light pollution layer, map-bounds filtering, and chronological travel routes connecting your RSVP'd events.
+- **Community Submissions & Galleries:** Add new star parties or dark sky sites manually or by pasting a website URL for auto-extraction, complete with geocoding, Bortle estimation, site amenities, and multi-photo carousels.
+- **Observation Log, Gear Locker & Night Vision Mode:** Record targets with Right Ascension/Declination coordinates and field notes, track your telescopes and cameras, and switch on crimson red-shift mode to protect dark-adapted vision at the eyepiece.
+
+    </td>
+    <td width="30%" valign="top">
+
+🌐 **[Live site](https://star-party.thenugespeaks.workers.dev/)**
+
+### Tech Stack
+
+**Core Framework & State**<br>
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-00B4D8?style=flat-square&logo=dart&logoColor=white)
+![Google Fonts](https://img.shields.io/badge/Google%20Fonts-4285F4?style=flat-square&logo=googlefonts&logoColor=white)
+
+**Backend & Database**<br>
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Mapping & Geospatial**<br>
+![Esri ArcGIS](https://img.shields.io/badge/Esri%20ArcGIS-0079C1?style=flat-square&logo=esri&logoColor=white)
+![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap%20Nominatim-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
+
+**Hosting, CI/CD & Tooling**<br>
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
+![Google Stitch](https://img.shields.io/badge/Google%20Stitch-1A73E8?style=flat-square&logo=google&logoColor=white)
+
+    </td>
+  </tr>
+</table>
+
+<details open>
+<summary><strong>Screenshots</strong></summary>
+
+<table>
+  <tr>
+    <td width="33%"><img src="./screenshots/dashboard.png" alt="Star Party dashboard"></td>
+    <td width="33%"><img src="./screenshots/find_a_party.png" alt="Find a Star Party map and list"></td>
+    <td width="33%"><img src="./screenshots/event_details_with_carousel.png" alt="Star Party event details"></td>
+  </tr>
+</table>
+
+</details>
+
+---
 
 ### 🎭 Scriptocracy
 
