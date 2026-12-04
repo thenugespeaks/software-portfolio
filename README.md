@@ -43,8 +43,8 @@ Anyone can browse the database immediately in **Guest Mode** with no login requi
 ![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Google Stitch](https://img.shields.io/badge/Google%20Stitch-1A73E8?style=flat-square&logo=google&logoColor=white)
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <details open>
