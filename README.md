@@ -137,7 +137,9 @@ New users join by email invitation:
 
     </td>
     <td width="30%" valign="top">
+[![Scriptocracy demo video](https://img.youtube.com/vi/93nW1sh3V8I/maxresdefault.jpg)](https://www.youtube.com/watch?v=93nW1sh3V8I)
 
+▶️ *Click the image to watch the full 12-minute demo on YouTube.*
 ### Tech Stack
 
 **Core Framework & State**<br>
