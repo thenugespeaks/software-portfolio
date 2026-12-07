@@ -53,8 +53,9 @@ Anyone can browse the database immediately in **Guest Mode** with no login requi
 <table>
   <tr>
     <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-dashboard.png" alt="Star Party dashboard"></td>
-    <td width="33%"><img src="" alt="Find a Star Party map and list"></td>
-    <td width="33%"><img src="./screenshots/event_details_with_carousel.png" alt="Star Party event details"></td>
+    <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-search.png" alt="Find a Star Party map and list"></td>
+    <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-event-details.png" alt="Star Party event details"></td>
+    <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-user-profile.png" alt="Star Party user profile"></td>
   </tr>
 </table>
 
