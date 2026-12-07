@@ -143,7 +143,7 @@ New users join by email invitation:
 ### Tech Stack
 
 **Core Framework & State**<br>
-![Meteor.js](https://shields.io)
+![Meteor.js](https://shields.io/bade/-Meteor.js)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
 ![Bootstrap](https://shields.io)
 
