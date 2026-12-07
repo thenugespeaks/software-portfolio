@@ -1,11 +1,13 @@
 
 ## 🚀 Featured Projects
-### 🌃 Star Party
+### 🌃 Star Party 🌐 **[Live site](https://star-party.thenugespeaks.workers.dev/)**
+**Star Party** is a cross-platform Flutter web, mobile, and desktop app featuring a searchable database of star parties and permanent dark sky sites for amateur astronomers and stargazers. 
+<details open>
 <table>
   <tr>
     <td width="70%" valign="top">
 
-**Star Party** is a cross-platform Flutter web, mobile, and desktop app featuring a searchable database of star parties and permanent dark sky sites for amateur astronomers and stargazers. Easily filter locations by event type, darkness rating (using color-coded **Bortle 1–9** badges), and map bounds, toggle a global light pollution overlay, plan multi-stop stargazing itineraries, and log your observing sessions—all inside a dark-adapted glassmorphic UI with a one-click **Night Vision** red-shift mode.
+**Star Party** Easily filter locations by event type, darkness rating (using color-coded **Bortle 1–9** badges), and map bounds, toggle a global light pollution overlay, plan multi-stop stargazing itineraries, and log your observing sessions—all inside a dark-adapted glassmorphic UI with a one-click **Night Vision** red-shift mode.
 
 Anyone can browse the database immediately in **Guest Mode** with no login required. Signing in with email or Google OAuth (powered by Supabase) unlocks saving and community contributions: RSVP to upcoming star parties, submit or edit star parties and dark sky sites (with URL auto-extraction and automatic geocoding), keep an observation log with RA/DEC coordinates, and manage your personal gear list.
 
@@ -19,7 +21,7 @@ Anyone can browse the database immediately in **Guest Mode** with no login requi
     </td>
     <td width="30%" valign="top">
 
-🌐 **[Live site](https://star-party.thenugespeaks.workers.dev/)**
+
 
 ### Tech Stack
 
@@ -47,14 +49,16 @@ Anyone can browse the database immediately in **Guest Mode** with no login requi
 </tr>
 </table>
 
-<details open>
+
 <summary><strong>Screenshots</strong></summary>
 
 <table>
   <tr>
     <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-dashboard.png" alt="Star Party dashboard"></td>
     <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-search.png" alt="Find a Star Party map and list"></td>
-    <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-event-details.png" alt="Star Party event details"></td>
+    <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-event-details.png" alt="Star Party event details"></td>    
+  </tr>
+  <tr>
     <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-user-profile.png" alt="Star Party user profile"></td>
   </tr>
 </table>
