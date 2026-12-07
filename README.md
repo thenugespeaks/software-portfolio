@@ -143,23 +143,12 @@ New users join by email invitation:
 ### Tech Stack
 
 **Core Framework & State**<br>
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-00B4D8?style=flat-square&logo=dart&logoColor=white)
-![Google Fonts](https://img.shields.io/badge/Google%20Fonts-4285F4?style=flat-square&logo=googlefonts&logoColor=white)
+![Meteor.js](https://shields.io)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+![Bootstrap](https://shields.io)
 
 **Backend & Database**<br>
-![Supabase](https://img.shields.io/badge/Mongodb-3FCF8E?style=flat-square&logo=mongodb&logoColor=white)
-
-**Mapping & Geospatial**<br>
-![Esri ArcGIS](https://img.shields.io/badge/Esri%20ArcGIS-0079C1?style=flat-square&logo=esri&logoColor=white)
-![OpenStreetMap](https://img.shields.io/badge/OpenStreetMap%20Nominatim-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)
-
-**Hosting, CI/CD & Tooling**<br>
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=flat-square&logo=google&logoColor=white)
-![Google Stitch](https://img.shields.io/badge/Google%20Stitch-1A73E8?style=flat-square&logo=google&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
 </td>
 </tr>
