@@ -143,9 +143,9 @@ New users join by email invitation:
 ### Tech Stack
 
 **Core Framework & State**<br>
-![Meteor.js](https://shields.io/bade/-Meteor.js)
+![Static Badge](https://img.shields.io/badge/Meteor-black?style=flat&logo=Meteor)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
-![Bootstrap](https://shields.io)
+![Static Badge](https://img.shields.io/badge/Bootstrap-white?style=flat&logo=Bootstrap)
 
 **Backend & Database**<br>
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
