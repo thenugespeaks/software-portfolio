@@ -73,8 +73,13 @@ Anyone can browse the database immediately in **Guest Mode** with no login requi
   <tr>
     <td width="70%" valign="top">
 
-## Overview
+## Demo
 
+[![Scriptocracy demo video](https://img.youtube.com/vi/93nW1sh3V8I/maxresdefault.jpg)](https://www.youtube.com/watch?v=93nW1sh3V8I)
+
+▶️ *Click the image to watch the full 12-minute demo on YouTube.*
+
+## Overview
 Playwrights spend a lot of time hunting down submission opportunities, keeping track of deadlines, and remembering which scripts went where. Scriptocracy brings all of that into one web app:
 
 1. **A crowdsourced opportunities database:** Playwrights share submission opportunities from theater companies, festivals, retreats, and residencies, so everyone benefits from what the community finds.
@@ -122,9 +127,7 @@ Playwrights spend a lot of time hunting down submission opportunities, keeping t
 
     </td>
     <td width="30%" valign="top">
-[![Scriptocracy demo video](https://img.youtube.com/vi/93nW1sh3V8I/maxresdefault.jpg)](https://www.youtube.com/watch?v=93nW1sh3V8I)
 
-▶️ *Click the image to watch the full 12-minute demo on YouTube.*
 ### Tech Stack
 
 **Core Framework & State**<br>
@@ -150,8 +153,6 @@ A private actor database for a theater lab. Actors DB lets the lab's organizers 
   <tr>
     <td width="70%" valign="top">
 
-**A private, searchable actors database for a playwrights' lab, with headshots, casting tools, and shared comments.**
-
 ## Demo
 
 [![Actors DB demo video](https://img.youtube.com/vi/4W-aW_Xecs0/maxresdefault.jpg)](https://www.youtube.com/watch?v=4W-aW_Xecs0)
@@ -162,7 +163,7 @@ A private actor database for a theater lab. Actors DB lets the lab's organizers 
 
 Actors DB replaced the spreadsheet that the Ma-Yi Writers Lab had used for years to keep track of actors. It turns a static list into a shared web app where lab members can search actors, compare similar types, discuss them, and cast them in their own scripts.
 
-Actors DB runs on the same platform as [Scriptocracy](#), a web app I built for playwrights, and reuses its invitation, user account, and script features.
+Actors DB runs on the same platform as [Scriptocracy](https://github.com/thenugespeaks/software-portfolio/blob/main/README.md#-scriptocracy), a web app I built for playwrights, and reuses its invitation, user account, and script features.
 
 ## Features
 
