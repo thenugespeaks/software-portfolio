@@ -120,21 +120,6 @@ Playwrights spend a lot of time hunting down submission opportunities, keeping t
 - Upload a profile image
 - Manage email subscriptions for weekly reports and final notices
 
-## Tech Stack
-
-<!-- Fill in the technologies used, for example: -->
-- **Front end:** Meteor.js and Handlebars
-- **Back end:** Node.js
-- **Database:** MongoDB
-- **Email:** Mailgun (inbound email parsing and scheduled reports)
-
-## Getting Started
-
-New users join by email invitation:
-1. Click **Accept Invitation** in the invite email
-2. Choose a username and password
-3. Start browsing the submissions database
-
     </td>
     <td width="30%" valign="top">
 [![Scriptocracy demo video](https://img.youtube.com/vi/93nW1sh3V8I/maxresdefault.jpg)](https://www.youtube.com/watch?v=93nW1sh3V8I)
@@ -154,40 +139,7 @@ New users join by email invitation:
 </td>
 </tr>
 </table>
-
-
-<summary><strong>Screenshots</strong></summary>
-
-<table>
-  <tr>
-    <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-dashboard.png" alt="Star Party dashboard"></td>
-    <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-search.png" alt="Find a Star Party map and list"></td>
-    <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-event-details.png" alt="Star Party event details"></td>    
-  </tr>
-  <tr>
-    <td width="33%"><img src="https://github.com/thenugespeaks/software-portfolio/blob/main/star-party-user-profile.png" alt="Star Party user profile"></td>
-  </tr>
-</table>
-
 </details>
-
-<table>
-  <tr>
-    <td width="33%"><img src="./screenshots/scriptocracy-1.png" alt="Scriptocracy dashboard"></td>
-    <td width="33%"><img src="./screenshots/scriptocracy-2.png" alt="Scriptocracy submissions list"></td>
-    <td width="33%"><img src="./screenshots/scriptocracy-3.png" alt="Scriptocracy reminder settings"></td>
-  </tr>
-</table>
-
-▶️ **[Watch the video demo](https://youtu.be/TODO)** &nbsp;·&nbsp; 🌐 **[Live site](https://TODO)** &nbsp;·&nbsp; 💻 **[Source code](https://github.com/thenugespeaks/TODO)**
-
-**Tech stack**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-<!-- TODO: confirm these badges match what Scriptocracy is actually built with -->
 
 <br>
 
