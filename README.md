@@ -268,7 +268,7 @@ Playwrights spend a lot of time hunting down submission opportunities, keeping t
 
 ### 📫 Let's talk
 
-I'm looking for my next senior engineering role. Integrations, full-stack, or platform work is a great fit.<br>
+I'm looking for my next software engineering role. Integrations, full-stack, or platform work is a great fit.<br>
 **[thenugespeaks@gmail.com](mailto:thenugespeaks@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/don-nguyen-980a9074)**
 
 </div>
