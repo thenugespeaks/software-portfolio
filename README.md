@@ -143,30 +143,83 @@ Playwrights spend a lot of time hunting down submission opportunities, keeping t
 
 <br>
 
-### 🎬 Actors DB
-
-**A private actor database for a theater lab.** Actors DB lets the lab's organizers search, filter, and manage their roster of actors (headshots, contact details, and casting notes) in one secure, members-only place. It's built on the Scriptocracy platform, so it reuses that codebase for a second real-world client.
-
+### Actors DB 🎬**
+A private actor database for a theater lab. Actors DB lets the lab's organizers search, filter, and manage their roster of actors (headshots, contact details, and casting notes) in one secure, members-only place. It's built on the Scriptocracy platform, so it reuses that codebase for a second real-world client.
+<details open>
 <table>
   <tr>
-    <td width="33%"><img src="./screenshots/actorsdb-1.png" alt="Actors DB roster view"></td>
-    <td width="33%"><img src="./screenshots/actorsdb-2.png" alt="Actors DB actor profile"></td>
-    <td width="33%"><img src="./screenshots/actorsdb-3.png" alt="Actors DB search and filters"></td>
-  </tr>
+    <td width="70%" valign="top">
+
+**A private, searchable actors database for a playwrights' lab, with headshots, casting tools, and shared comments.**
+
+## Demo
+
+[![Actors DB demo video](https://img.youtube.com/vi/4W-aW_Xecs0/maxresdefault.jpg)](https://www.youtube.com/watch?v=4W-aW_Xecs0)
+
+▶️ *Click the image to watch the full 7-minute demo on YouTube.*
+
+## Overview
+
+Actors DB replaced the spreadsheet that the Ma-Yi Writers Lab had used for years to keep track of actors. It turns a static list into a shared web app where lab members can search actors, compare similar types, discuss them, and cast them in their own scripts.
+
+Actors DB runs on the same platform as [Scriptocracy](#), a web app I built for playwrights, and reuses its invitation, user account, and script features.
+
+## Features
+
+### 🔍 Search and Filter Actors
+- Browse actors in a headshot gallery with "load more" pagination
+- Search by first or last name, with results that update instantly as you type
+- Filter by gender, location, ethnicity, and union status (such as SAG-AFTRA)
+- Clear all filters with one click
+
+### 👤 Actor Profiles
+- View each actor's details, including website and email address
+- **Comment threads:** Lab members can leave comments on an actor and reply to each other
+- **Similar actors:** See other actors of a similar type (currently based on gender and ethnicity), and click through to compare them, which is useful when casting
+
+### 👀 Watch List
+- Watch actors you want to keep track of with one click
+- See how many other members are watching each actor
+- Keep your watched actors in one list for quick casting
+
+### 🎭 Casting Tools
+- Add scripts or projects and define their roles (such as name, gender, and age range)
+- Assign watched actors to one or more roles in a script
+- See each script's cast list by role, and add or remove actors as you go
+
+### ➕ Add Your Own Actors
+- Add actors by first and last name
+- **Automatic headshot search:** The app searches the web for headshots of the actor, and you choose the right one from the suggestions
+- Actors you add are visible only to you, so they don't change the lab's shared list
+
+### 🔒 Private and Invitation Only
+- Only invited lab members can sign in and see the list
+- Only the administrator can add or edit actors in the shared list
+- New members join by email invitation: click **Accept Invitation**, then choose a password and username
+
+    </td>
+    <td width="30%" valign="top">
+
+### Tech Stack
+
+### Tech Stack
+
+**Core Framework & State**<br>
+![Meteor.js](https://img.shields.io/badge/Meteor-black?style=for-the-badge&logo=Meteor)
+![Handlebars](https://img.shields.io/badge/Handlebars-339933?style=for-the-badge&logo=handlebars&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-white?style=for-the-badge&logo=Bootstrap)
+
+**Backend & Database**<br>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+
+</td>
+</tr>
 </table>
 
-▶️ **[Watch the video demo](https://youtu.be/TODO)** &nbsp;·&nbsp; 💻 **[Source code](https://github.com/thenugespeaks/TODO)**
-<!-- Private app? Keep the demo video and delete the source link. -->
+</details>
 
-**Tech stack**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-<!-- TODO: confirm -->
-
-<br>
+---
 
 ### 📈 Full-Stack Stock Quotes App
 
