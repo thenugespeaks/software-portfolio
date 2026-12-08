@@ -143,12 +143,12 @@ New users join by email invitation:
 ### Tech Stack
 
 **Core Framework & State**<br>
-![Meteor.js](https://img.shields.io/badge/Meteor-black?style=flat&logo=Meteor)
-![Handlebars](https://img.shields.io/badge/Handlebars-339933?logo=handlebars&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-white?style=flat&logo=Bootstrap)
+![Meteor.js](https://img.shields.io/badge/Meteor-black?style=for-the-badge&logo=Meteor)
+![Handlebars](https://img.shields.io/badge/Handlebars-339933?style=for-the-badge&logo=handlebars&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-white?style=for-the-badge&logo=Bootstrap)
 
 **Backend & Database**<br>
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
 </td>
